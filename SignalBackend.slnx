@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../SignalMonitor.Wpf/SignalMonitor.Wpf.csproj" />
+  <Project Path="SignalBackend.csproj" />
+</Solution>
